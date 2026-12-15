@@ -358,9 +358,9 @@ pre {
 
 .code-body {
   display: none;
-  padding: 18px 20px;
-  font-size: 0.79rem;
-  line-height: 1.65;
+  padding: 16px 18px;
+  font-size: 0.76rem;
+  line-height: 1.62;
   overflow-x: auto;
   color: var(--text-secondary);
 }
@@ -471,6 +471,7 @@ pre {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.76rem;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 .project-title {

@@ -80,7 +80,7 @@
             </div>
             <div class="code-endpoint">
               <span class="http-get">GET</span>
-              <span>/api/v1/developer/pablo-galvan</span>
+              <span>/api/v1/pablo-galvan</span>
             </div>
             <div class="code-tabs" role="tablist">
               <button class="code-tab active" role="tab" aria-selected="true" data-tab="json">JSON</button>
@@ -90,18 +90,18 @@
 
           <pre class="code-body active" id="tab-json"><code><span class="t-punc">{</span>
   <span class="t-key">"nombre"</span><span class="t-punc">:</span> <span class="t-str">"Pablo Agustín Galván"</span><span class="t-punc">,</span>
-  <span class="t-key">"rol"</span><span class="t-punc">:</span> <span class="t-str">"Desarrollador Backend Java (Trainee / Jr)"</span><span class="t-punc">,</span>
+  <span class="t-key">"rol"</span><span class="t-punc">:</span> <span class="t-str">"Backend Java (Trainee / Jr)"</span><span class="t-punc">,</span>
   <span class="t-key">"ubicacion"</span><span class="t-punc">:</span> <span class="t-str">"Buenos Aires, Argentina"</span><span class="t-punc">,</span>
-  <span class="t-key">"modalidad"</span><span class="t-punc">:</span> <span class="t-punc">[</span><span class="t-str">"Remoto"</span><span class="t-punc">,</span> <span class="t-str">"Híbrido"</span><span class="t-punc">,</span> <span class="t-str">"Presencial AMBA"</span><span class="t-punc">],</span>
+  <span class="t-key">"modalidad"</span><span class="t-punc">:</span> <span class="t-punc">[</span><span class="t-str">"Remoto"</span><span class="t-punc">,</span> <span class="t-str">"Híbrido"</span><span class="t-punc">,</span> <span class="t-str">"AMBA"</span><span class="t-punc">],</span>
   <span class="t-key">"stack_core"</span><span class="t-punc">:</span> <span class="t-punc">[</span>
-    <span class="t-str">"Java 17+"</span><span class="t-punc">,</span> <span class="t-str">"Spring Boot"</span><span class="t-punc">,</span> <span class="t-str">"Spring Data JPA"</span><span class="t-punc">,</span>
+    <span class="t-str">"Java 17+"</span><span class="t-punc">,</span> <span class="t-str">"Spring Boot"</span><span class="t-punc">,</span> <span class="t-str">"JPA"</span><span class="t-punc">,</span>
     <span class="t-str">"PostgreSQL"</span><span class="t-punc">,</span> <span class="t-str">"REST APIs"</span><span class="t-punc">,</span> <span class="t-str">"C#"</span><span class="t-punc">,</span> <span class="t-str">"Git"</span>
   <span class="t-punc">],</span>
   <span class="t-key">"calidad_y_equipo"</span><span class="t-punc">:</span> <span class="t-punc">{</span>
     <span class="t-key">"pull_requests"</span><span class="t-punc">:</span> <span class="t-num">470</span><span class="t-punc">,</span>
     <span class="t-key">"casos_qa_jira"</span><span class="t-punc">:</span> <span class="t-num">390</span><span class="t-punc">,</span>
-    <span class="t-key">"testing"</span><span class="t-punc">:</span> <span class="t-punc">[</span><span class="t-str">"JUnit"</span><span class="t-punc">,</span> <span class="t-str">"Postman"</span><span class="t-punc">,</span> <span class="t-str">"QA Funcional"</span><span class="t-punc">],</span>
-    <span class="t-key">"ia_workflow"</span><span class="t-punc">:</span> <span class="t-str">"Claude Code + persistencia_ia/"</span>
+    <span class="t-key">"testing"</span><span class="t-punc">:</span> <span class="t-punc">[</span><span class="t-str">"JUnit"</span><span class="t-punc">,</span> <span class="t-str">"Postman"</span><span class="t-punc">,</span> <span class="t-str">"QA"</span><span class="t-punc">],</span>
+    <span class="t-key">"ia"</span><span class="t-punc">:</span> <span class="t-str">"Claude Code + persistencia_ia/"</span>
   <span class="t-punc">},</span>
   <span class="t-key">"ingles"</span><span class="t-punc">:</span> <span class="t-str">"B1 Intermedio (EF SET)"</span><span class="t-punc">,</span>
   <span class="t-key">"status"</span><span class="t-punc">:</span> <span class="t-str">"200 OK — Listo para sumar"</span>
@@ -118,14 +118,14 @@
 <span class="t-kw">var</span> pablo <span class="t-punc">=</span> <span class="t-kw">new</span> <span class="t-type">BackendDeveloper</span><span class="t-punc">(</span>
     <span class="t-str">"Pablo Galván"</span><span class="t-punc">,</span>
     <span class="t-str">"UNGS — Informática (Dic 2026)"</span><span class="t-punc">,</span>
-    <span class="t-type">List</span><span class="t-punc">.</span>of<span class="t-punc">(</span><span class="t-str">"Java 17+"</span><span class="t-punc">,</span> <span class="t-str">"Spring Boot"</span><span class="t-punc">,</span> <span class="t-str">"PostgreSQL"</span><span class="t-punc">,</span> <span class="t-str">"JUnit"</span><span class="t-punc">),</span>
-    <span class="t-str">"Claude Code (gobernanza y validación)"</span><span class="t-punc">,</span>
+    <span class="t-type">List</span><span class="t-punc">.</span>of<span class="t-punc">(</span><span class="t-str">"Java 17+"</span><span class="t-punc">,</span> <span class="t-str">"Spring Boot"</span><span class="t-punc">,</span> <span class="t-str">"SQL"</span><span class="t-punc">),</span>
+    <span class="t-str">"Claude Code (gobernanza IA)"</span><span class="t-punc">,</span>
     <span class="t-kw">true</span>
 <span class="t-punc">);</span></code></pre>
 
           <div class="code-footer">
             <span class="status-200">HTTP 200 OK</span>
-            <span>application/json · UTF-8</span>
+            <span id="code-meta">application/json · UTF-8</span>
           </div>
         </div>
       </div>
@@ -209,7 +209,7 @@
               </div>
               <div class="metric">
                 <strong>7</strong>
-                <span>Integrantes Scrum</span>
+                <span>Equipo Scrum</span>
               </div>
               <div class="metric">
                 <strong>+100</strong>

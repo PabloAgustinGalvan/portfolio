@@ -5,6 +5,8 @@ const panels = {
   java: document.getElementById('tab-java')
 };
 
+const codeMeta = document.getElementById('code-meta');
+
 tabs.forEach((tab) => {
   tab.addEventListener('click', () => {
     const target = tab.dataset.tab;
@@ -16,6 +18,9 @@ tabs.forEach((tab) => {
     Object.entries(panels).forEach(([key, panel]) => {
       if (panel) panel.classList.toggle('active', key === target);
     });
+    if (codeMeta) {
+      codeMeta.textContent = target === 'java' ? 'Java 17+ · BackendDeveloper.java' : 'application/json · UTF-8';
+    }
   });
 });
 
