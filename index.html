@@ -140,7 +140,54 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Proyecto 1: API REST Gimnasio -->
+          <!-- Proyecto 1 (Destacado full-width): Turnos API -->
+          <article class="card project-card project-featured reveal">
+            <div class="project-top">
+              <span class="project-tag">Backend · Spring Security + JWT · Proyecto Propio</span>
+              <span class="project-date">2026</span>
+            </div>
+            <h3 class="project-title">Turnos API — Gestión de Reservas y Servicios</h3>
+            <p class="project-summary">
+              API RESTful en <strong>Java 17</strong> y <strong>Spring Boot 3</strong> con autenticación stateless (<strong>Spring Security + JWT + BCrypt</strong>), control de roles (<code>CLIENTE</code> / <code>ADMIN</code>), validación anti-solapamiento de horarios, manejo global de errores JSON, documentación <strong>Swagger/OpenAPI</strong>, <strong>Docker Compose</strong> y CI automático en GitHub Actions.
+            </p>
+
+            <div class="arch-flow" aria-label="Flujo de seguridad y arquitectura">
+              <span>JWT Filter (Stateless)</span>
+              <span class="arch-arrow">→</span>
+              <span>Controllers + @Valid</span>
+              <span class="arch-arrow">→</span>
+              <span>Reglas de Negocio (Anti-Solapamiento)</span>
+              <span class="arch-arrow">→</span>
+              <span>Spring Data JPA · PostgreSQL</span>
+            </div>
+
+            <ul class="project-bullets">
+              <li><strong>Seguridad &amp; Ownership:</strong> registro y login con BCrypt + Bearer JWT; cada cliente gestiona solo sus turnos (<code>403 Forbidden</code> ante accesos cruzados) y el rol <code>ADMIN</code> administra el catálogo de servicios.</li>
+              <li><strong>Integridad de agenda:</strong> consulta JPQL anti-solapamiento por profesional (<code>409 Conflict</code>) con liberación automática de horario al cancelar y paginación + filtros por estado (<code>Pageable</code>).</li>
+              <li><strong>Calidad y despliegue:</strong> <code>@RestControllerAdvice</code> con errores estructurados, suite de <strong>14 tests unitarios y de integración (JUnit 5, Mockito y MockMvc + H2)</strong> corriendo en <strong>GitHub Actions</strong> y entorno reproducible con <strong>Docker Compose</strong>.</li>
+            </ul>
+
+            <div class="pill-list">
+              <span>Java 17</span>
+              <span>Spring Boot 3</span>
+              <span>Spring Security</span>
+              <span>JWT</span>
+              <span>PostgreSQL</span>
+              <span>Swagger / OpenAPI</span>
+              <span>Docker Compose</span>
+              <span>JUnit 5 &amp; MockMvc</span>
+              <span>GitHub Actions CI</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/PabloAgustinGalvan/turnos-api" target="_blank" rel="noopener noreferrer" class="text-link">
+                <span>Ver código en GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: API REST Gimnasio -->
           <article class="card project-card reveal">
             <div class="project-top">
               <span class="project-tag">Backend · Proyecto Independiente</span>
@@ -263,24 +310,24 @@
             <h3 class="stack-title">Backend &amp; APIs</h3>
             <div class="pill-list">
               <span>Java 17+</span>
-              <span>Spring Boot</span>
+              <span>Spring Boot 3</span>
+              <span>Spring Security &amp; JWT</span>
               <span>Spring Data JPA</span>
               <span>Hibernate</span>
               <span>APIs RESTful</span>
-              <span>HTTP / JSON / DTOs</span>
-              <span>POO</span>
+              <span>Swagger / OpenAPI</span>
               <span>C#</span>
             </div>
           </div>
 
           <div class="card stack-card reveal">
-            <h3 class="stack-title">Bases de Datos</h3>
+            <h3 class="stack-title">Bases de Datos &amp; Contenedores</h3>
             <div class="pill-list">
               <span>PostgreSQL</span>
               <span>SQL (DDL / DML)</span>
               <span>Modelado Relacional</span>
-              <span>Joins &amp; Consultas</span>
-              <span>MySQL / JDBC</span>
+              <span>MySQL / H2</span>
+              <span>Docker &amp; Compose</span>
               <span>Integridad de Datos</span>
             </div>
           </div>
@@ -288,10 +335,10 @@
           <div class="card stack-card reveal">
             <h3 class="stack-title">Calidad &amp; Testing</h3>
             <div class="pill-list">
-              <span>JUnit</span>
+              <span>JUnit 5 &amp; Mockito</span>
+              <span>MockMvc (Integración)</span>
               <span>Postman</span>
               <span>Testing Funcional</span>
-              <span>Regresión &amp; Smoke</span>
               <span>Unity Test Framework</span>
               <span>Jira (Bugs &amp; Test Cases)</span>
             </div>
